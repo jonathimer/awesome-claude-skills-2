@@ -109,6 +109,10 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[jonathimer/devmarketing-skills](https://github.com/jonathimer/devmarketing-skills)** - 33 skills for developer marketing — built for devs who skip landing pages and go straight to docs
+  - Covers HN strategy, technical tutorials, docs-as-marketing, Reddit engagement, developer onboarding, newsletters, SEO for devtools
+  - Installation: `npx add-skill jonathimer/devmarketing-skills`
+
 
 ### Individual Skills
 
